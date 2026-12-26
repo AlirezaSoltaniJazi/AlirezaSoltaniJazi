@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://alirezasoltanijazi.github.io"><img src="https://img.shields.io/badge/Website_%26_CV-0b7a66?style=for-the-badge" alt="Website and CV"/></a>
   <a href="https://linkedin.com/in/alireza-soltani-jazi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://medium.com/@alireza.soltani.jazi"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="mailto:alireza.soltani.jazi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
