@@ -9,7 +9,7 @@
   <a href="mailto:alireza.soltani.jazi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I lead testing for products where failure is expensive: **regulated healthcare, payments and large marketplaces**. I have **9+ years** in test automation across **web, mobile and API**, and I build **AI tools that make testing faster**.
+I lead testing for products where failure is expensive: **regulated healthcare, payments and large marketplaces**. I have **10+ years** in test automation across **web, mobile and API**, and I build **AI tools that make testing faster**.
 
 - 🩺 **Now:** Lead SDET & QA at **[Huma](https://huma.com)**, owning quality for a global healthcare programme launched in **20 countries**
 - 🤖 **Building:** an **agentic AI tool** that automates API, web, Android and iOS tests, plus RAG assistants and code-review agents
@@ -95,12 +95,12 @@ I lead testing for products where failure is expensive: **regulated healthcare, 
 |---|---|---|
 | **Huma** | Lead SDET & QA | Jan 2026 – Present |
 | **Huma** | Senior SDET | Feb 2025 – Dec 2025 |
-| **Divar** (Hezardastan Group) | Lead Test Engineer | Aug 2024 – Dec 2025 |
-| **Divar** (Hezardastan Group) | Senior Test Engineer | Apr 2024 – Aug 2024 |
-| **Cafe Bazaar / BazaarPay** (Hezardastan Group) | Senior Test Engineer | Oct 2021 – Apr 2024 |
-| **Digikala / Digipay** | Software Test Engineer | Jan 2020 – Oct 2021 |
-| **Avihang** | Software Test Engineer | Sep 2018 – Jan 2020 |
-| **Dropp Technologies** | Software Test Engineer | Nov 2017 – May 2018 |
+| **Divar** (Hezardastan Group) | Lead Test Engineer | Sep 2023 – Jan 2025 |
+| **Divar** (Hezardastan Group) | Senior Test Engineer | May 2023 – Sep 2023 |
+| **Cafe Bazaar / BazaarPay** (Hezardastan Group) | Senior Test Engineer | Nov 2020 – May 2023 |
+| **Digikala / Digipay** | Software Test Engineer | Feb 2019 – Nov 2020 |
+| **Avihang** | Software Test Engineer | Oct 2017 – Feb 2019 |
+| **Dropp Technologies** | Software Test Engineer | Dec 2016 – Sep 2017 |
 
 🎓 B.Sc. Software Engineering · 🏆 Employee of the Month
 
