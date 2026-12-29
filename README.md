@@ -64,7 +64,10 @@ I lead testing for products where failure is expensive: **regulated healthcare, 
 </td></tr>
 </table>
 
-✍️ **I also wrote:** **[How to Create an Impressive AI Coding Skill That Works Everywhere](https://medium.com/@alireza.soltani.jazi/how-to-create-an-impressive-ai-coding-skill-that-works-everywhere-6841eb541266)** (Medium, 2026)
+✍️ **I also wrote:**
+
+- **[Beyond Prompts: 12 Disciplines Behind AI Agents That Actually Work](https://medium.com/@alireza.soltani.jazi/beyond-prompts-12-disciplines-behind-ai-agents-that-actually-work-675324459c2a)** (Medium, 2026)
+- **[How to Create an Impressive AI Coding Skill That Works Everywhere](https://medium.com/@alireza.soltani.jazi/how-to-create-an-impressive-ai-coding-skill-that-works-everywhere-6841eb541266)** (Medium, 2026)
 
 ## 🏅 Results at work
 
